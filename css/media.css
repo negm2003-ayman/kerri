@@ -1,0 +1,38 @@
+@media screen and (max-width:770px) {
+    .about .container {
+        display: block !important;
+    }
+
+    .about .img {
+        width: 100% !important;
+    }
+
+    .about .content {
+        width: 100% !important;
+        margin-top: 50px;
+    }
+
+    .contact .contact-ico {
+        display: block !important;
+    }
+
+    .contact .contact-ico .ico {
+        width: 100% !important;
+    }
+
+    .contact .contact-inputs {
+        width: 100% !important;
+    }
+
+    .contact .contact-inputs input {
+        width: 100% !important;
+        margin-top: -8px !important;
+    }
+
+    .numbers .row {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+}
